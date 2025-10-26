@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Markdown Viewer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        Markdown Viewer
+        &nbsp;
+        <div>
+          <img
+            id="github-avatar"
+            src='https://gravatar.com/avatar/6186ba6947c2e62f86b8c8ad54eede4f?s=200&d=robohash&r=x'
+            width=34
+            height=34
+            style="border-radius:50%;vertical-align:middle;border:1px solid #ccc"
+          />
+          <a id="personal-link" href="https://github.com/quanpham8899">The Handsome Duke</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <aside sidebar-collapsed="false" id="sidebar" class="sidebar">
+        <div id="md-list-header">
+          <h2>List of Markdown files</h2>
+          <div class="sidebar-button-container" style="display:flex;justify-content:end;gap:8px">
+            <button class="button-sm" id="md-theme-toggle" title="Toggle Markdown Theme">
+              <img
+                src="./public/night-mode.png"
+                width=24
+                height=24
+                alt="Toggle Theme"
+              />
+            </button>
+            <button class="button-sm" id="sidebar-toggle-button" title="Toggle Sidebar">
+              <img
+                src="./public/sidebar.png"
+                width=24
+                height=24
+                alt="Toggle Sidebar"
+              />
+            </button>
+          </div>
+        </div>
+        <div id="md-list" style="padding-top:8px">
+        </div>
+      </aside>
+
+
+      <section class="preview" id="preview" review-theme="light">
+        <div style="color:#9fb0c8">No document loaded — try open a file or load ./README.md</div>
+      </section>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/2.4.0/purify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
